@@ -22,7 +22,7 @@ Currently finishing Class 10 and opening up **4–6 weeks right after my board e
 ![Git](https://shields.io)
 ![Google Cloud](https://shields.io)
 ![Anthropic Claude](https://shields.io)
-
+![Freebuff](https://shields.io)
 ---
 
 ### 🏆 Beyond Code
