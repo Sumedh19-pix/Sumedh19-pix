@@ -6,7 +6,7 @@ Currently finishing Class 10 and opening up **4–6 weeks right after my board e
 
 ---
 
-### 🚀 Featured Builds
+### A few projects
 * **[founder-mode](https://github.com)** `TypeScript` — A 2D open-world RPG engine in high-density pixel art featuring *Founder Mode*, a persistent multiplayer startup simulator set in San Francisco.
 * **[padhleyaar](https://github.com)** `JavaScript` — Free, zero-login CBSE Class 10 study platform covering Maths, Science, SST, English, AI, and IT with four interactive kit types per subject.
 * **[smartcitytwin](https://github.com)** `HTML / JS` — A 3D smart city digital twin demo for Seawoods–Nerul (Navi Mumbai) featuring live-style city layers and an interactive Q&A assistant.
@@ -14,7 +14,7 @@ Currently finishing Class 10 and opening up **4–6 weeks right after my board e
 
 ---
 
-### 🛠️ What I Build With
+###  My tech stack
 ![Python](https://shields.io)
 ![TypeScript](https://shields.io)
 ![JavaScript](https://shields.io)
@@ -25,7 +25,7 @@ Currently finishing Class 10 and opening up **4–6 weeks right after my board e
 ![Freebuff](https://shields.io)
 ---
 
-### 🏆 Beyond Code
+### Beyond Code
 * **Product & Startup Design:** Designed commercial apparel graphics for **Besharam Clothing**; Runner-Up at **Inter-School DAV Shark Tank**; **Eureka! Junior** participant.
 * **Communication & Strategy:** Winner at **YMCA Bombay Team Debate**, Best Delegate (UNHRC) at **DAV MUN**, and multi-time quiz champion—skills I use to pitch products, write clear docs, and understand users.
 
